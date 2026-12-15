@@ -37,6 +37,14 @@ Watch the claw closely, or linger because one particular crystal made you smile.
 
 Try a grab first. Find your rhythm as you go.
 
+## Behind the island: motivation, delivery and operations
+
+This small project involved concrete choices: buddy selection for character recognition, feedback and practice for newcomers, and a keepsake preview with file exports. I also set out how content could lead to real play, which behaviors should guide further investment, and how a production handoff would need to be validated.
+
+**Delivered:** A playable prototype, bilingual presentation and demo, model preview and file exports. **To validate next:** Newcomer experience, returns, a community experiment and physical fulfillment.
+
+[Read the product case: from a grab to a finished piece](product-story.html?lang=en)
+
 ## Where the island began
 
 Prism Crew grew out of Ruby’s childhood memories of Gold Miner. She named her grabbing hero Vaster the Gold Miner and built him an island of colorful crystals and companions.

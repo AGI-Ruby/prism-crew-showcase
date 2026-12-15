@@ -16,6 +16,16 @@
 
 [中文介绍源稿](playbook-zh.md) · [English Playbook](playbook-en.md) · [下载公开 MP4](https://raw.githubusercontent.com/AGI-Ruby/prism-crew-showcase/main/assets/prism-crew-demo.mp4)
 
+## 产品案例 · Product case
+
+我负责从产品定义、体验取舍到原型验收与双语发布，使用 Codex 推进开发。案例拆解角色动机、新手激活、模型交接、内容到试玩的路径，以及下一步如何验证复玩与付费。
+
+The case follows my decisions across product definition, experience design, prototype acceptance and bilingual release with Codex-assisted development. It separates delivered capabilities from proposed activation, repeat-play and commerce experiments.
+
+[阅读中文产品案例](https://agi-ruby.github.io/prism-crew-showcase/product-story.html?lang=zh) · [Read the English product case](https://agi-ruby.github.io/prism-crew-showcase/product-story.html?lang=en)
+
+**状态 / Status:** 试玩与展示已发布，模型文件导出已复核；用户增长、社区活动与线下交付待验证。 / Playable presentation published and exports checked; growth, community execution and physical fulfillment remain unvalidated.
+
 ---
 
 ## A childhood grab. A whole new island.
